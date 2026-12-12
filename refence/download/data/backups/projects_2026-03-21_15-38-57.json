@@ -1,0 +1,218 @@
+{
+    "projects": [
+        {
+            "id": 1,
+            "slug": "leave-application",
+            "title": "Leave Application Management System",
+            "description": "Web-based platform for students to apply for leave and admins to manage applications with SMTP notifications and IP logging.",
+            "thumbnail": "uploads/projects/project1/s1.png",
+            "tech_stack": [
+                "PHP",
+                "Bootstrap",
+                "SQL Server",
+                "SMTP"
+            ],
+            "github_url": "https://github.com/vraj-maheshwari/leaveapplication",
+            "live_url": "",
+            "images": [
+                "uploads/projects/project1/s1.png",
+                "uploads/projects/project1/s2.png",
+                "uploads/projects/project1/s3.png",
+                "uploads/projects/project1/s4.png",
+                "uploads/projects/project1/s5.png",
+                "uploads/projects/project1/s6.png",
+                "uploads/projects/project1/s7.png",
+                "uploads/projects/project1/s8.png",
+                "uploads/projects/project1/s9.png",
+                "uploads/projects/project1/s10.png",
+                "uploads/projects/project1/s11.png",
+                "uploads/projects/project1/s12.png",
+                "uploads/projects/project1/s13.png",
+                "uploads/projects/project1/s14.png",
+                "uploads/projects/project1/s15.png",
+                "uploads/projects/project1/s16.png",
+                "uploads/projects/project1/s17.png",
+                "uploads/projects/project1/s18.png",
+                "uploads/projects/project1/s19.png",
+                "uploads/projects/project1/s20.png"
+            ]
+        },
+        {
+            "id": 2,
+            "slug": "facial-recognition",
+            "title": "Facial Recognition Attendance System",
+            "description": "Automated attendance system using facial recognition with KNN model trained on 100+ images per student.",
+            "thumbnail": "uploads/projects/project2/img1.png",
+            "tech_stack": [
+                "Python",
+                "Flask",
+                "OpenCV",
+                "YOLO",
+                "KNN"
+            ],
+            "github_url": "https://github.com/vraj-maheshwari/facial_recognisation_based_attendance_system",
+            "live_url": "",
+            "images": [
+                "uploads/projects/project2/img1.png",
+                "uploads/projects/project2/img2.png",
+                "uploads/projects/project2/img3.png",
+                "uploads/projects/project2/img4.png",
+                "uploads/projects/project2/img5.png",
+                "uploads/projects/project2/img7.png",
+                "uploads/projects/project2/img8.png",
+                "uploads/projects/project2/img9.png",
+                "uploads/projects/project2/img10.png"
+            ]
+        },
+        {
+            "id": 3,
+            "slug": "ai-chatbot",
+            "title": "Trainable AI/ML Chatbot",
+            "description": "Customizable chatbot using data and LLaMA2, capable of being trained and fine-tuned using different LLMs for specific organizations.",
+            "thumbnail": "uploads/projects/project3/img1.png",
+            "tech_stack": [
+                "Python",
+                "LLaMA2",
+                "AI/ML",
+                "LLM"
+            ],
+            "github_url": "",
+            "live_url": "",
+            "status": "currently working",
+            "images": []
+        },
+        {
+            "id": 4,
+            "slug": "port-scanner",
+            "title": "Windows Ports Scanner",
+            "description": "A comprehensive port scanner tool that scans all ports on your PC and displays what services are running on each port.",
+            "thumbnail": "uploads/projects/project4/Screenshot 2025-08-01 105104.png",
+            "tech_stack": [
+                "Python",
+                "Flask",
+                "Threading"
+            ],
+            "github_url": "https://github.com/vraj-maheshwari/port_scanner_project",
+            "live_url": "",
+            "images": [
+                "uploads/projects/project4/Screenshot 2025-08-01 105104.png",
+                "uploads/projects/project4/Screenshot 2025-08-01 110306.png"
+            ]
+        },
+        {
+            "id": 5,
+            "slug": "ai-agent",
+            "title": "AI Chat Agent",
+            "description": "A backend system for an AI-powered chat agent with user authentication, chat history, and smart Q&A handling. Uses vector search with ChromaDB and LLM-based fallback via Together.AI for dynamic responses.",
+            "thumbnail": "uploads/projects/project5/pic1.jpeg",
+            "tech_stack": [
+                "Python",
+                "Flask",
+                "MongoDB",
+                "React",
+                "ChromaDB",
+                "Together.AI API"
+            ],
+            "github_url": "https://github.com/vraj-maheshwari/chatbot_backend_prj",
+            "live_url": "",
+            "images": [
+                "uploads/projects/project5/pic1.jpeg",
+                "uploads/projects/project5/s1.png",
+                "uploads/projects/project5/s2.png",
+                "uploads/projects/project5/s3.png",
+                "uploads/projects/project5/s4.png",
+                "uploads/projects/project5/s5.png"
+            ]
+        },
+        {
+            "id": 6,
+            "slug": "nail-art",
+            "title": "Nail Art Studio Website",
+            "description": "A beautiful, responsive nail art studio website with admin functionality for managing gallery content. Features modern design, dynamic photo gallery, and secure admin panel for content management.",
+            "thumbnail": "uploads/projects/project6/screenshot1.png",
+            "tech_stack": [
+                "PHP",
+                "HTML",
+                "CSS",
+                "Bootstrap",
+                "JSON"
+            ],
+            "github_url": "https://github.com/vraj-maheshwari/nailartstudio",
+            "live_url": "https://nailart.great-site.net/",
+            "images": [
+                "uploads/projects/project6/screenshot1.png",
+                "uploads/projects/project6/screenshot2.png",
+                "uploads/projects/project6/screenshot3.png",
+                "uploads/projects/project6/screenshot4.png",
+                "uploads/projects/project6/screenshot5.png"
+            ]
+        },
+        {
+            "id": 7,
+            "slug": "lan-scanner-pro",
+            "title": "LAN Scanner Pro",
+            "description": "LAN Scanner Pro is an advanced, Python-based desktop application that provides a user-friendly interface to simplify LAN scanning. Its feature list includes support for multi-threaded scans, port detection, device fingerprinting, topology visualization, and vulnerability hints, all with reports that can be exported using Tkinter.",
+            "thumbnail": "uploads/projects/lan-scanner-pro/screenshot-2025-11-19-230451_1768930842_696fbe1aa81fd.png",
+            "tech_stack": [
+                "Python",
+                "ipaddress",
+                "socket",
+                "threading",
+                "tkinter"
+            ],
+            "github_url": "https://github.com/vraj-maheshwari/Advanced_Lanscanner",
+            "live_url": "https://vraj-maheshwari.github.io/Advanced_Lanscanner/",
+            "images": [
+                "uploads/projects/lan-scanner-pro/image_1768930842_696fbe1aa4c8f.png",
+                "uploads/projects/lan-scanner-pro/screenshot-2025-11-19-230451_1768930842_696fbe1aa81fd.png",
+                "uploads/projects/lan-scanner-pro/screenshot-2025-11-19-230559_1768930857_696fbe2979141.png",
+                "uploads/projects/lan-scanner-pro/screenshot-2025-11-19-230655_1768930868_696fbe3485f86.png",
+                "uploads/projects/lan-scanner-pro/screenshot-2025-11-19-230717_1768930881_696fbe4153b83.png"
+            ]
+        },
+        {
+            "id": 8,
+            "slug": "zoom-optics-optical-store-website",
+            "title": "Zoom Optics – Optical Store Website",
+            "description": "Developed a responsive and SEO-optimized website for an optical store using HTML, CSS, JavaScript, and PHP. Implemented product showcase, service sections, image carousel, and contact features like click-to-call and Google Maps integration. Applied SEO techniques including meta tags, Open Graph, and structured schema markup. Designed for cross-device compatibility, smooth navigation, and improved local search visibility with a focus on user engagement and conversions.",
+            "thumbnail": "uploads/projects/zoom-optics-optical-store-website/screenshot-2026-03-21-152122_1774086754_69be6a62622b2.png",
+            "tech_stack": [
+                "PHP",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "github_url": "",
+            "live_url": "https://zoomoptics.great-site.net/",
+            "images": [
+                "uploads/projects/zoom-optics-optical-store-website/screenshot-2026-03-21-152122_1774086754_69be6a62622b2.png",
+                "uploads/projects/zoom-optics-optical-store-website/screenshot-2026-03-21-152136_1774086754_69be6a6262819.png",
+                "uploads/projects/zoom-optics-optical-store-website/screenshot-2026-03-21-152147_1774086754_69be6a6262d29.png",
+                "uploads/projects/zoom-optics-optical-store-website/screenshot-2026-03-21-152159_1774086754_69be6a6263178.png",
+                "uploads/projects/zoom-optics-optical-store-website/screenshot-2026-03-21-152212_1774086754_69be6a6263696.png"
+            ],
+            "status": "completed"
+        },
+        {
+            "id": 9,
+            "slug": "schemaagent-ai-intelligent-erp-query-engine",
+            "title": "SchemaAgent AI – Intelligent ERP Query Engine",
+            "description": "Built a production-ready AI system that transforms natural language into high-performance SQL for ERP analytics.\r\nDesigned a schema-aware AI agent capable of understanding complex databases with 100+ tables.\r\nOptimized large-scale data handling to efficiently process and query millions of records in real time.\r\nEngineered automated schema reduction to improve AI accuracy and reduce query complexity.\r\nImplemented intelligent analytics views to minimize heavy joins and accelerate query performance.\r\nEnabled dynamic chart visualizations for sales, profit, and trend analysis directly from AI responses.\r\nIntegrated multi-model LLM architecture for efficient query generation and answer synthesis.\r\nDeveloped secure execution layers to enforce read-only SQL and prevent unsafe operations.\r\nBuilt real-time streaming responses using Server-Sent Events (SSE) for seamless user experience.\r\nArchitected a scalable, modular system adaptable across multiple ERP environments",
+            "thumbnail": "uploads/projects/",
+            "tech_stack": [
+                "Laravel",
+                "PHP",
+                "MySQL",
+                "Redis",
+                "Google Gemini API",
+                "SSE",
+                "SQL",
+                "Chart.js"
+            ],
+            "github_url": "",
+            "live_url": "",
+            "images": [],
+            "status": "Working"
+        }
+    ]
+}

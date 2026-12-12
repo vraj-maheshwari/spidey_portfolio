@@ -1,0 +1,79 @@
+{
+    "certificates": [
+        {
+            "id": 1,
+            "title": "Certificate 1",
+            "image": "uploads/certificates/img1.jpeg"
+        },
+        {
+            "id": 2,
+            "title": "Certificate 2",
+            "image": "uploads/certificates/img2.png"
+        },
+        {
+            "id": 3,
+            "title": "Certificate 3",
+            "image": "uploads/certificates/img3.png"
+        },
+        {
+            "id": 4,
+            "title": "Certificate 4",
+            "image": "uploads/certificates/img4.png"
+        },
+        {
+            "id": 5,
+            "title": "Certificate 5",
+            "image": "uploads/certificates/img5.png"
+        },
+        {
+            "id": 6,
+            "title": "Certificate 6",
+            "image": "uploads/certificates/img6.png"
+        },
+        {
+            "id": 7,
+            "title": "Certificate 7",
+            "image": "uploads/certificates/img7.png"
+        },
+        {
+            "id": 8,
+            "title": "Certificate 8",
+            "image": "uploads/certificates/img8.png"
+        },
+        {
+            "id": 9,
+            "title": "Certificate 9",
+            "image": "uploads/certificates/img9.png"
+        },
+        {
+            "id": 10,
+            "title": "Certificate 10",
+            "image": "uploads/certificates/img10.png"
+        },
+        {
+            "id": 11,
+            "title": "Certificate 11",
+            "image": "uploads/certificates/img11.jpeg"
+        },
+        {
+            "id": 12,
+            "title": "Certificate 12",
+            "image": "uploads/certificates/img12.png"
+        },
+        {
+            "id": 13,
+            "title": "Certificate 13",
+            "image": "uploads/certificates/img13.jpg"
+        },
+        {
+            "id": 14,
+            "title": "Certificate 14",
+            "image": "uploads/certificates/img14.png"
+        },
+        {
+            "id": 15,
+            "title": "Certificate 15",
+            "image": "uploads/certificates/img15.png"
+        }
+    ]
+}

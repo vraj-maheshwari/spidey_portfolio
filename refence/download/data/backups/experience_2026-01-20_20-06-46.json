@@ -1,0 +1,44 @@
+{
+    "timeline": [
+        {
+            "id": 1,
+            "title": "Trainee — Code Crafters Program",
+            "organization": "Sarjen Systems Pvt Ltd, Ahmedabad",
+            "date": "Apr-May 2025 (Weekends)",
+            "description": "Practical training under Mr. Akash Podhiyar in HTML, CSS, JS, React.js. Completed daily hands-on tasks and peer collaboration.",
+            "type": "work"
+        },
+        {
+            "id": 2,
+            "title": "Education",
+            "organization": "College of Agricultural Information Technology, AAU, Anand",
+            "date": "2022-2026",
+            "description": "B.Tech in Agricultural Information Technology - Distinction with GPA 8.22",
+            "type": "education"
+        },
+        {
+            "id": 3,
+            "title": "Schooling",
+            "organization": "New English School, Nadiad",
+            "date": "2010-2021",
+            "description": "Secondary and Higher Secondary Education - Distinction",
+            "type": "education"
+        },
+        {
+            "id": 4,
+            "title": "Software Developer Intern",
+            "organization": "Brain Bean Technolabs",
+            "date": "15/12/2025",
+            "description": "started new position as a software developer intern at Brain Bean Technolabs and currently i am working on Database chatbot.",
+            "type": "work"
+        },
+        {
+            "id": 5,
+            "title": "Software Developer Intern",
+            "organization": "Brain Bean Technolabs",
+            "date": "15/12/2025",
+            "description": "started new position as a software developer intern at Brain Bean Technolabs and currently i am working on Database chatbot.",
+            "type": "work"
+        }
+    ]
+}

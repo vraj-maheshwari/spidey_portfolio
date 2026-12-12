@@ -1,0 +1,33 @@
+{
+    "name": "Vraj Maheshwari",
+    "title": "Passionate Software Developer",
+    "greeting": "Hello, I M",
+    "description": "Final-year B.Tech student passionate about building scalable applications and solving real-world problems using technology.",
+    "profile_image": "uploads/profile/vraj2.jpg",
+    "about_image": "uploads/profile/vraj3.jpeg",
+    "about_text": "Final-year B.Tech student in Agricultural Information Technology with a strong foundation in software development. Passionate about Software Development, AI/ML, and Cybersecurity. Eager to start a professional career as a software developer where I can contribute to impactful projects, continue learning, and grow into a leadership role. Actively seeking opportunities in IT or software development to apply my technical skills and develop professionally.",
+    "stats": {
+        "projects": 8,
+        "certificates": 15,
+        "experience_months": 3
+    },
+    "tech_stack": [
+        "Laravel",
+        "Python",
+        "AI/ML",
+        "Flask",
+        "PHP"
+    ],
+    "contact": {
+        "email": "vrajmaheshwari06@gmail.com",
+        "linkedin": "https://linkedin.com/in/vraj-maheshwari-6537ba278",
+        "github": "https://github.com/vraj-maheshwari"
+    },
+    "ambassador": {
+        "enabled": true,
+        "image": "uploads/profile/ambassodor.png",
+        "title": "Selected As Google Student Ambassador of Our Campus",
+        "tenure": "2025–Present",
+        "description": "Leading AI awareness and innovation initiatives on campus, inspiring fellow students to explore the frontiers of artificial intelligence and machine learning."
+    }
+}

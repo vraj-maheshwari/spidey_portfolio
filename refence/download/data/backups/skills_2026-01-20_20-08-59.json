@@ -1,0 +1,40 @@
+{
+    "skills": [
+        {
+            "id": 1,
+            "icon": "fas fa-code",
+            "title": "Frontend",
+            "description": "HTML, CSS, JavaScript, React.js, Bootstrap"
+        },
+        {
+            "id": 2,
+            "icon": "fas fa-server",
+            "title": "Backend",
+            "description": "Python, Flask, PHP, .NET Core MVC"
+        },
+        {
+            "id": 3,
+            "icon": "fas fa-database",
+            "title": "Database",
+            "description": "SQL, MySQL, SQL Server"
+        },
+        {
+            "id": 4,
+            "icon": "fas fa-brain",
+            "title": "AI/ML",
+            "description": "Pandas, Scikit-learn, OpenCV, YOLO, KNN"
+        },
+        {
+            "id": 5,
+            "icon": "fas fa-tools",
+            "title": "Tools",
+            "description": "GitHub, VS Code, Jupyter Notebook, Xampp"
+        },
+        {
+            "id": 6,
+            "icon": "fas fa-graduation-cap",
+            "title": "Learning",
+            "description": "MERN Stack, DSA"
+        }
+    ]
+}
